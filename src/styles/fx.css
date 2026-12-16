@@ -1,0 +1,44 @@
+/* ============ Estilos das animações ============ */
+
+/* Aparecer ao rolar */
+[data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity 0.8s var(--ease) var(--delay, 0ms), transform 0.8s var(--ease) var(--delay, 0ms); }
+[data-reveal].is-in { opacity: 1; transform: none; }
+/* cards que usam transform próprio: só a opacidade + translate separado */
+.person[data-reveal], .svc[data-reveal] { transform: none; translate: 0 28px; transition: opacity 0.8s var(--ease) var(--delay, 0ms), translate 0.8s var(--ease) var(--delay, 0ms), transform 0.35s var(--ease), box-shadow 0.35s, border-color 0.35s; }
+.person[data-reveal] { transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+.person[data-reveal].is-in, .svc[data-reveal].is-in { translate: 0 0; }
+.svc[data-reveal].is-in:hover { transform: translateY(-4px); }
+
+/* Palavras do título */
+[data-split] .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; }
+[data-split] .w > span { display: inline-block; transform: translateY(110%); }
+.split-ready [data-split] .w > span { transform: none; transition: transform 0.9s var(--ease) calc(var(--i) * 90ms + 100ms); }
+
+/* Palavras que se alternam */
+.rotator { display: inline-block; height: 1.6em; overflow: hidden; vertical-align: bottom; transition: width 0.6s var(--ease); }
+.rotator__track { display: flex; flex-direction: column; }
+.rotator__track span { display: block; width: max-content; height: 1.6em; color: #fff; font-weight: 700; background: linear-gradient(transparent 62%, rgba(230, 57, 70, 0.55) 62% 92%, transparent 92%); }
+
+/* Odômetro */
+.odo { display: inline-block; height: 1em; overflow: hidden; vertical-align: top; line-height: 1; }
+.odo__reel { display: flex; flex-direction: column; transform: translateY(0); }
+.odo__reel span { height: 1em; }
+.odo-go .odo__reel { transform: translateY(calc(var(--d) * -1em)); transition: transform 1.8s cubic-bezier(0.2, 0.9, 0.2, 1) calc(var(--i) * 180ms); }
+
+/* Luz que segue o mouse */
+[data-glow-group] > * { isolation: isolate; }
+[data-glow-group] > *::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 1;
+  background: radial-gradient(260px circle at var(--mx, -999px) var(--my, -999px), rgba(29, 111, 165, 0.12), transparent 60%);
+  opacity: 0; transition: opacity 0.35s;
+}
+[data-glow-group]:hover > *::after { opacity: 1; }
+.person::after { background: radial-gradient(260px circle at var(--mx, -999px) var(--my, -999px), rgba(255, 255, 255, 0.22), transparent 60%) !important; }
+
+/* Confete */
+.confetti { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 90; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  [data-reveal], [data-split] .w > span { opacity: 1 !important; transform: none !important; translate: none !important; }
+}

@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClinPet | Pet Shop e Clínica Veterinária em Guriri, São Mateus - ES</title>
+  <meta name="description" content="ClinPet: clínica veterinária e pet shop em Guriri, São Mateus - ES. Consultas, vacinas, castração, cirurgias, exames, banho e tosa. Nota 4,5 no Google." />
+  <meta name="theme-color" content="#0b2540" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+</head>
+<body>
+  <!-- Ícones (usados com <svg><use href="#i-nome"/></svg>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-paw" viewBox="0 0 24 24"><ellipse cx="6" cy="9.5" rx="2.1" ry="2.6"/><ellipse cx="10" cy="5.6" rx="2.1" ry="2.7"/><ellipse cx="14.6" cy="5.6" rx="2.1" ry="2.7"/><ellipse cx="18.4" cy="9.6" rx="2.1" ry="2.6"/><path d="M12.3 11.3c-2.6 0-6 3.6-6 6.3 0 2 1.6 2.7 3 2.7 1.3 0 2-.7 3-.7s1.8.7 3.1.7c1.4 0 3-.7 3-2.7 0-2.7-3.4-6.3-6.1-6.3z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></symbol>
+    <symbol id="i-steth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3H4a1 1 0 0 0-1 1v5a5 5 0 0 0 10 0V4a1 1 0 0 0-1-1h-1"/><path d="M8 14v1a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></symbol>
+    <symbol id="i-syringe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a1 1 0 0 1-1.4 0l-2.6-2.6a1 1 0 0 1 0-1.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.5L4.5 19A2 2 0 0 0 6.2 22h11.6a2 2 0 0 0 1.7-3L14 9.5V2M8.5 2h7M7 16h10"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.7 3 4 3.7 4 4.5V17a2 2 0 0 0 .6 1.4M10 5 8 7M2 12h20M7 19v2M17 19v2"/><path d="M4 12v4a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4v-4"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.7 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.5 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 15l2 2 4-4"/></symbol>
+    <symbol id="i-whats" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm0-21.6A11.8 11.8 0 0 0 1.8 17.9L.2 23.8l6-1.6A11.8 11.8 0 1 0 12 .2z"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-bone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10c.7-.7 1.7 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .8.7 1.8 0 2.5l-7 7c-.7.7-1.7 0-2.5 0a2.5 2.5 0 0 0 0 5c.3 0 .5.2.5.5a2.5 2.5 0 1 0 5 0c0-.8-.7-1.8 0-2.5z"/></symbol>
+    <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5C10.5 3.5 8 3 6.5 4 4 5.5 4.5 9 5.5 11c.6 1.3.8 3 1 4.5.3 2.5 1 5.5 2.5 5.5s1.5-3 3-3 1.5 3 3 3 2.2-3 2.5-5.5c.2-1.5.4-3.2 1-4.5 1-2 1.5-5.5-1-7-1.5-1-4-.5-5.5 1.5z"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5S12.5 5.5 12 3c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-rainbow" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M3 17a9 9 0 0 1 18 0" stroke="#e63946"/><path d="M6 17a6 6 0 0 1 12 0" stroke="#f4a261"/><path d="M9 17a3 3 0 0 1 6 0" stroke="#2a9d8f"/></symbol>
+  </svg>
+
+
+  <!-- ============ TOPO ============ -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="ClinPet, início">
+        <span class="logo__mark"><svg><use href="#i-paw"/></svg></span>
+        <span class="logo__text"><small>Pet Shop &amp; Clínica</small><strong>Clin<em>Pet</em></strong></span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <a href="#inicio" class="is-active">Início</a>
+        <a href="#clinica">A Clínica</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#cirurgias">Cirurgias</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="btn btn--outline header__cta" data-wa data-elastic href="#">
+        <svg><use href="#i-calendar"/></svg> Agendar consulta
+      </a>
+      <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <canvas class="hero__paws" aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="script" data-reveal>Cuidado que faz a diferença <svg class="script__heart"><use href="#i-heart"/></svg></p>
+          <h1 class="hero__title">
+            <span data-split>Bem-vindo à</span>
+            <span class="hero__brand" data-split>ClinPet</span>
+            <span class="hero__sub" data-split>Pet Shop &amp; Veterinária</span>
+          </h1>
+
+          <p class="hero__lead" data-reveal>
+            Cuidamos de
+            <span class="rotator" aria-label="cães, gatos, coelhos e aves">
+              <span class="rotator__track">
+                <span>cães</span><span>gatos</span><span>coelhos</span><span>aves</span>
+              </span>
+            </span>
+            com amor, ciência e atenção a cada detalhe. Clínica, banho &amp; tosa e pet shop num só lugar, em Guriri.
+          </p>
+
+          <ul class="hero__feats" data-reveal>
+            <li><span class="ic"><svg><use href="#i-heart"/></svg></span>Atendimento carinhoso</li>
+            <li><span class="ic"><svg><use href="#i-steth"/></svg></span>Médico veterinário</li>
+            <li><span class="ic"><svg><use href="#i-scissors"/></svg></span>Banho &amp; tosa</li>
+            <li><span class="ic"><svg><use href="#i-bag"/></svg></span>Pet shop completo</li>
+          </ul>
+
+          <div class="hero__ctas" data-reveal>
+            <a class="btn btn--red" data-wa data-elastic href="#">Agendar pelo WhatsApp <svg><use href="#i-paw"/></svg></a>
+            <a class="btn btn--ghost" data-tel href="#"><svg><use href="#i-phone"/></svg> <span data-tel-text>(27) 99944-2545</span></a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__blob" aria-hidden="true"></div>
+          <img class="hero__dog" src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1100&q=75" alt="Cachorro feliz olhando para a câmera" fetchpriority="high" />
+          <div class="float-card float-card--rating" data-reveal>
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg class="half"><use href="#i-star"/></svg></div>
+            <p><strong>4,5</strong> no Google</p>
+            <small>79 avaliações</small>
+          </div>
+          <div class="float-card float-card--status" data-reveal>
+            <span class="status-dot"></span>
+            <div><strong data-status-title>Aberto agora</strong><small data-status-text>até 17h</small></div>
+          </div>
+          <svg class="hero__doodle hero__doodle--1" aria-hidden="true"><use href="#i-heart"/></svg>
+          <svg class="hero__doodle hero__doodle--2" aria-hidden="true"><use href="#i-paw"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA: ENDEREÇO E HORÁRIOS ============ -->
+    <section class="info" id="clinica">
+      <div class="container info__row">
+        <figure class="info__photo" data-reveal>
+          <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=700&q=70" alt="Veterinária analisando exame no computador" loading="lazy" />
+        </figure>
+
+        <article class="info-card info-card--red" data-reveal>
+          <div class="info-card__head">
+            <span class="info-card__ic"><svg><use href="#i-pin"/></svg></span>
+            <h3>ClinPet<br /><span>Pet Shop e Clínica</span></h3>
+          </div>
+          <p class="info-card__body">R. Oldemar Faria Santos, 300<br />Guriri Sul, São Mateus - ES<br />CEP 29945-530</p>
+          <a class="info-card__tel" data-tel href="#"><svg><use href="#i-phone"/></svg> <span data-tel-text>(27) 99944-2545</span></a>
+          <a class="btn btn--red btn--sm" data-rota href="#" target="_blank" rel="noopener">Como chegar <svg><use href="#i-paw"/></svg></a>
+        </article>
+
+        <button class="paw-button" type="button" aria-label="Soltar patinhas" data-confetti>
+          <svg><use href="#i-paw"/></svg>
+        </button>
+
+        <article class="info-card info-card--blue" data-reveal>
+          <div class="info-card__head">
+            <span class="info-card__ic info-card__ic--blue"><svg><use href="#i-clock"/></svg></span>
+            <h3>Horários de<br /><span>atendimento</span></h3>
+          </div>
+          <ul class="hours" data-hours></ul>
+          <p class="info-card__status"><span class="status-dot"></span> <span data-status-line>Aberto agora</span></p>
+          <a class="btn btn--blue btn--sm" data-wa href="#">Falar no WhatsApp <svg><use href="#i-paw"/></svg></a>
+        </article>
+
+        <figure class="info__photo" data-reveal>
+          <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=70" alt="Golden retriever sendo escovado no banho e tosa" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ EQUIPE ============ -->
+    <section class="team" id="equipe">
+      <div class="container">
+        <header class="sec-head" data-reveal>
+          <p class="script">Gente que ama bicho</p>
+          <h2>Quem cuida do seu pet</h2>
+          <span class="sec-head__line"></span>
+        </header>
+
+        <div class="team__grid" data-glow-group>
+          <article class="person" data-reveal data-tilt>
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&h=720&q=70" alt="Médico veterinário de jaleco" loading="lazy" />
+            <div class="person__tag"><strong>Dr. Paulo</strong><span>Médico Veterinário</span><small>Clínica e cirurgia</small></div>
+          </article>
+          <article class="person" data-reveal data-tilt>
+            <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=600&h=720&q=70" alt="Profissional fazendo carinho em um gato" loading="lazy" />
+            <div class="person__tag"><strong>Atendimento clínico</strong><span>Consultas e retornos</span><small>Cães, gatos e exóticos</small></div>
+          </article>
+          <article class="person" data-reveal data-tilt>
+            <img src="https://images.unsplash.com/photo-1647002380358-fc70ed2f04e0?auto=format&fit=crop&w=600&h=720&q=70" alt="Cachorro tomando banho com toalha" loading="lazy" />
+            <div class="person__tag"><strong>Banho &amp; Tosa</strong><span>Estética animal</span><small>Higiênica, máquina e tesoura</small></div>
+          </article>
+          <article class="person" data-reveal data-tilt>
+            <img src="https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&w=600&h=720&q=70" alt="Cachorro descansando em caminha nova" loading="lazy" />
+            <div class="person__tag"><strong>Pet Shop</strong><span>Rações e acessórios</span><small>Tudo pro dia a dia</small></div>
+          </article>
+        </div>
+
+        <div class="center">
+          <a class="btn btn--red btn--sm" data-wa data-elastic href="#">Conhecer a equipe <svg><use href="#i-paw"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="services" id="servicos">
+      <div class="container services__grid">
+        <div class="services__intro">
+          <p class="script" data-reveal>O que oferecemos</p>
+          <h2 data-reveal>Nossos <span>serviços</span> <svg class="services__heart"><use href="#i-heart"/></svg></h2>
+          <p data-reveal>Da consulta de rotina ao banho cheiroso: tudo o que seu pet precisa, com a mesma equipe que já conhece ele pelo nome. Toque em um serviço para ver os detalhes.</p>
+          <div class="services__pets" data-reveal>
+            <div class="services__splash" aria-hidden="true"></div>
+            <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=700&q=70" alt="Cachorro e gato juntos" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="services__list" data-glow-group>
+          <button class="svc" data-reveal data-svc="consultas"><span class="svc__ic"><svg><use href="#i-steth"/></svg></span><span><strong>Consultas</strong><small>Check-up completo e acompanhamento</small></span><svg class="svc__go"><use href="#i-arrow"/></svg></button>
+          <button class="svc" data-reveal data-svc="vacinas"><span class="svc__ic svc__ic--blue"><svg><use href="#i-syringe"/></svg></span><span><strong>Vacinação</strong><small>Protocolos para filhotes e adultos</small></span><svg class="svc__go"><use href="#i-arrow"/></svg></button>
+          <button class="svc" data-reveal data-svc="cirurgia"><span class="svc__ic"><svg><use href="#i-scissors"/></svg></span><span><strong>Castração e cirurgias</strong><small>Procedimentos com segurança</small></span><svg class="svc__go"><use href="#i-arrow"/></svg></button>
+          <button class="svc" data-reveal data-svc="exames"><span class="svc__ic svc__ic--blue"><svg><use href="#i-flask"/></svg></span><span><strong>Exames</strong><small>Laboratoriais e diagnóstico</small></span><svg class="svc__go"><use href="#i-arrow"/></svg></button>
+          <button class="svc" data-reveal data-svc="banho"><span class="svc__ic"><svg><use href="#i-bath"/></svg></span><span><strong>Banho &amp; Tosa</strong><small>Higiene, hidratação e perfume</small></span><svg class="svc__go"><use href="#i-arrow"/></svg></button>
+          <button class="svc" data-reveal data-svc="petshop"><span class="svc__ic svc__ic--blue"><svg><use href="#i-bag"/></svg></span><span><strong>Pet Shop</strong><small>Rações, petiscos e acessórios</small></span><svg class="svc__go"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+
+      <div class="species">
+        <div class="container species__row">
+          <figure class="specie" data-reveal><img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=240&h=240&q=70" alt="" loading="lazy" /><figcaption>Cães</figcaption></figure>
+          <figure class="specie" data-reveal><img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=240&h=240&q=70" alt="" loading="lazy" /><figcaption>Gatos</figcaption></figure>
+          <figure class="specie" data-reveal><img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=240&h=240&q=70" alt="" loading="lazy" /><figcaption>Coelhos</figcaption></figure>
+          <figure class="specie" data-reveal><img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?auto=format&fit=crop&w=240&h=240&q=70" alt="" loading="lazy" /><figcaption>Pequenos mamíferos</figcaption></figure>
+          <figure class="specie" data-reveal><img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=240&h=240&q=70" alt="" loading="lazy" /><figcaption>Aves</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POR QUE ESCOLHER ============ -->
+    <section class="why">
+      <div class="container">
+        <h2 class="why__title" data-reveal><svg><use href="#i-heart"/></svg> Por que escolher a ClinPet?</h2>
+        <ul class="why__list">
+          <li data-reveal><span class="why__ic"><svg><use href="#i-heart"/></svg></span>Atendimento humano<br />e carinhoso</li>
+          <li data-reveal><span class="why__ic"><svg><use href="#i-steth"/></svg></span>Estrutura e<br />conhecimento técnico</li>
+          <li data-reveal><span class="why__ic"><svg><use href="#i-shield"/></svg></span>Ambiente seguro<br />e limpo</li>
+          <li data-reveal><span class="why__ic"><svg><use href="#i-pin"/></svg></span>Localização fácil<br />em Guriri</li>
+          <li data-reveal><span class="why__ic"><svg><use href="#i-rainbow"/></svg></span>Lugar que acolhe<br />todo mundo</li>
+        </ul>
+
+        <div class="stats">
+          <div class="stat" data-reveal><strong><span data-odometer="4,5">4,5</span><svg><use href="#i-star"/></svg></strong><span>nota no Google</span></div>
+          <div class="stat" data-reveal><strong><span data-odometer="79">79</span></strong><span>avaliações de tutores</span></div>
+          <div class="stat" data-reveal><strong><span data-odometer="50">50</span><em>+</em></strong><span>tipos de cirurgia</span></div>
+          <div class="stat" data-reveal><strong><span data-odometer="5">5</span></strong><span>tipos de pets atendidos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CIRURGIAS ============ -->
+    <section class="surg" id="cirurgias" data-surg>
+      <div class="container surg__grid">
+        <aside class="surg__side" data-reveal>
+          <img src="https://images.unsplash.com/photo-1599443015574-be5fe8a05783?auto=format&fit=crop&w=800&h=900&q=70" alt="Pug de colar elisabetano se recuperando de cirurgia" loading="lazy" />
+          <div class="surg__side-body">
+            <p class="script">Centro cirúrgico</p>
+            <h2>Cirurgias que realizamos</h2>
+            <p>Dos procedimentos de rotina, como a castração, às cirurgias ortopédicas e oftálmicas: avaliação antes, cuidado durante e acompanhamento depois.</p>
+            <div class="surg__big"><strong><span data-odometer="50">50</span>+</strong><span>procedimentos<br />cirúrgicos</span></div>
+            <a class="btn btn--red" data-wa data-elastic href="#">Avaliar meu pet <svg><use href="#i-paw"/></svg></a>
+          </div>
+        </aside>
+
+        <div class="surg__main">
+          <div class="surg__top" data-reveal>
+            <label class="surg__search">
+              <svg><use href="#i-search"/></svg>
+              <input type="search" placeholder="Procure uma cirurgia (ex.: patela, castração, hérnia)" data-surg-search aria-label="Procurar cirurgia" />
+            </label>
+            <span class="surg__count" data-surg-count aria-live="polite"></span>
+          </div>
+          <div class="surg__tabs" role="tablist" aria-label="Especialidades" data-surg-tabs data-reveal></div>
+          <ul class="surg__list" data-surg-list></ul>
+          <p class="surg__empty" data-surg-empty hidden>Não achou? Pergunte pra gente no WhatsApp, avaliamos cada caso. 🐾</p>
+          <p class="surg__note">* Incluindo testículos não descidos. Toque em uma cirurgia para tirar dúvidas pelo WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <section class="gallery" id="galeria">
+      <div class="container">
+        <header class="sec-head" data-reveal>
+          <p class="script">Momentos por aqui</p>
+          <h2>A ClinPet em imagens</h2>
+          <span class="sec-head__line"></span>
+        </header>
+
+        <div class="filters" role="tablist" aria-label="Filtrar fotos" data-reveal>
+          <button class="is-on" data-filter="todos">Todos</button>
+          <button data-filter="clinica">Clínica</button>
+          <button data-filter="banho">Banho &amp; Tosa</button>
+          <button data-filter="petshop">Pet Shop</button>
+          <button data-filter="pacientes">Pacientes</button>
+        </div>
+
+        <div class="gallery__grid" data-gallery>
+          <figure data-cat="clinica"><img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=600&h=460&q=70" alt="Exame clínico em gato" loading="lazy" /></figure>
+          <figure data-cat="pacientes"><img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=600&h=460&q=70" alt="Filhote de gato brincando" loading="lazy" /></figure>
+          <figure data-cat="banho"><img src="https://images.unsplash.com/photo-1647002380358-fc70ed2f04e0?auto=format&fit=crop&w=600&h=460&q=70" alt="Cachorro no banho" loading="lazy" /></figure>
+          <figure data-cat="clinica"><img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=600&h=460&q=70" alt="Tubos de exame laboratorial" loading="lazy" /></figure>
+          <figure data-cat="petshop"><img src="https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&w=600&h=460&q=70" alt="Cachorro em caminha nova" loading="lazy" /></figure>
+          <figure data-cat="pacientes"><img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&h=460&q=70" alt="Buldogue francês de moletom amarelo" loading="lazy" /></figure>
+          <figure data-cat="clinica"><img src="https://images.unsplash.com/photo-1599443015574-be5fe8a05783?auto=format&fit=crop&w=600&h=460&q=70" alt="Pug de colar elisabetano após cirurgia" loading="lazy" /></figure>
+          <figure data-cat="banho"><img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&h=460&q=70" alt="Escovação de golden retriever" loading="lazy" /></figure>
+          <figure data-cat="pacientes"><img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=600&h=460&q=70" alt="Coelho branco" loading="lazy" /></figure>
+          <figure data-cat="petshop"><img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?auto=format&fit=crop&w=600&h=460&q=70" alt="Cachorro com brinquedo" loading="lazy" /></figure>
+          <figure data-cat="banho"><img src="https://images.unsplash.com/photo-1527526029430-319f10814151?auto=format&fit=crop&w=600&h=460&q=70" alt="Shih tzu com lacinho depois da tosa" loading="lazy" /></figure>
+          <figure data-cat="pacientes"><img src="https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?auto=format&fit=crop&w=600&h=460&q=70" alt="Gato e cachorro deitados na grama" loading="lazy" /></figure>
+        </div>
+
+        <div class="center">
+          <a class="btn btn--red btn--sm" data-wa data-elastic href="#">Ver mais no WhatsApp <svg><use href="#i-paw"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES ============ -->
+    <section class="reviews">
+      <div class="container reviews__head">
+        <div data-reveal>
+          <p class="script">Quem conhece, recomenda</p>
+          <h2>O que dizem os tutores</h2>
+        </div>
+        <div class="reviews__score" data-reveal>
+          <strong>4,5</strong>
+          <div>
+            <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg class="half"><use href="#i-star"/></svg></div>
+            <small>79 avaliações no Google</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="drag" data-drag>
+        <div class="drag__track">
+          <blockquote class="review"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>“Excelente atendimento, serviço e preço, além da localização.”</p><footer><span class="avatar">C</span>Cliente no Google</footer></blockquote>
+          <blockquote class="review"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>“Excelente profissional, Dr. Paulo, parabéns pelo trabalho.”</p><footer><span class="avatar">C</span>Cliente no Google</footer></blockquote>
+          <blockquote class="review"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>“Estrutura excelente aliada com conhecimento acadêmico e experiência!”</p><footer><span class="avatar">C</span>Cliente no Google</footer></blockquote>
+          <blockquote class="review"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>“Ótima experiência. Bom atendimento. Levei uma gata para castração e foi tudo certinho.”</p><footer><span class="avatar avatar--blue">G</span>Geovani C.</footer></blockquote>
+          <blockquote class="review"><div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div><p>“Carinhoso e atencioso com os animais, competência e responsabilidade indiscutíveis. Super indico, e o preço também é o melhor.”</p><footer><span class="avatar">R</span>Roseane M.</footer></blockquote>
+        </div>
+        <p class="drag__hint"><svg><use href="#i-arrow"/></svg> arraste para o lado</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO / MAPA ============ -->
+    <section class="contact" id="contato">
+      <div class="container contact__grid">
+        <div class="contact__text" data-reveal>
+          <p class="script">Venha nos visitar</p>
+          <h2>Seu pet é muito bem-vindo por aqui</h2>
+          <p>Agende pelo WhatsApp e a gente já separa um horário certinho para ele. Ficamos em Guriri Sul, pertinho da praia.</p>
+          <ul class="contact__list">
+            <li><svg><use href="#i-pin"/></svg> R. Oldemar Faria Santos, 300 - Guriri Sul, São Mateus - ES</li>
+            <li><svg><use href="#i-phone"/></svg> <a data-tel href="#"><span data-tel-text>(27) 99944-2545</span></a></li>
+            <li><svg><use href="#i-clock"/></svg> <span data-hours-inline></span></li>
+            <li><svg><use href="#i-insta"/></svg> <a data-ig href="#"><span data-ig-text>@clinpetguriri</span></a></li>
+          </ul>
+          <div class="hero__ctas">
+            <a class="btn btn--red" data-wa data-elastic href="#"><svg><use href="#i-whats"/></svg> Agendar agora</a>
+            <a class="btn btn--line" data-rota href="#" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg> Traçar rota</a>
+          </div>
+        </div>
+        <div class="contact__map" data-reveal>
+          <iframe title="Mapa da ClinPet" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-map></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="logo"><span class="logo__mark"><svg><use href="#i-paw"/></svg></span><span class="logo__text"><small>Pet Shop &amp; Clínica</small><strong>Clin<em>Pet</em></strong></span></a>
+        <p>Cuidado de qualidade, com amor e experiência, para quem é da família.</p>
+        <div class="footer__social"><a data-ig href="#" aria-label="Instagram da ClinPet"><svg><use href="#i-insta"/></svg></a><a data-wa href="#" aria-label="WhatsApp da ClinPet"><svg><use href="#i-whats"/></svg></a></div>
+        <p class="footer__lgbt"><svg><use href="#i-rainbow"/></svg> Empresa que acolhe a comunidade LGBTQ+</p>
+      </div>
+      <div>
+        <h4>Links rápidos</h4>
+        <ul><li><a href="#inicio">Início</a></li><li><a href="#clinica">A Clínica</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#cirurgias">Cirurgias</a></li><li><a href="#equipe">Equipe</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#contato">Contato</a></li></ul>
+      </div>
+      <div>
+        <h4>Serviços</h4>
+        <ul><li>Consultas</li><li>Vacinação</li><li>Castração</li><li>Exames</li><li><a href="#cirurgias">Cirurgias</a></li><li>Banho &amp; Tosa</li><li>Pet Shop</li></ul>
+      </div>
+      <div>
+        <h4>Informações</h4>
+        <ul class="footer__info">
+          <li><svg><use href="#i-pin"/></svg> R. Oldemar Faria Santos, 300<br />Guriri Sul, São Mateus - ES</li>
+          <li><svg><use href="#i-phone"/></svg> <a data-tel href="#"><span data-tel-text>(27) 99944-2545</span></a></li>
+          <li><svg><use href="#i-clock"/></svg> <span data-hours-inline></span></li>
+          <li><svg><use href="#i-insta"/></svg> <a data-ig href="#"><span data-ig-text>@clinpetguriri</span></a></li>
+        </ul>
+      </div>
+      <div class="footer__wa">
+        <p>Agende pelo WhatsApp <svg><use href="#i-paw"/></svg></p>
+        <a class="btn btn--wa" data-wa data-elastic href="#"><svg><use href="#i-whats"/></svg> Chamar agora</a>
+      </div>
+    </div>
+    <p class="footer__copy">© <span data-year>2026</span> ClinPet - Pet Shop e Clínica Veterinária. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a class="wa-float" data-wa href="#" aria-label="Conversar no WhatsApp"><svg><use href="#i-whats"/></svg></a>
+
+  <!-- Janela de detalhes do serviço (nasce do card clicado) -->
+  <div class="modal" data-modal hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" data-close aria-label="Fechar"><svg><use href="#i-close"/></svg></button>
+      <img class="modal__img" alt="" />
+      <div class="modal__content">
+        <p class="script" data-m-kicker></p>
+        <h3 id="modal-title" data-m-title></h3>
+        <p data-m-text></p>
+        <ul class="modal__list" data-m-list></ul>
+        <a class="btn btn--red" data-m-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-whats"/></svg> Agendar este serviço</a>
+      </div>
+    </div>
+  </div>
+
+  <canvas class="confetti" aria-hidden="true"></canvas>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
